@@ -1,0 +1,6 @@
+{
+  "name": "Artisanal Commerce",
+  "description": "Patisserie Professional bakery financial management and artisanal commerce dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
